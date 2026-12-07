@@ -1,0 +1,18 @@
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Validation and settings
+pydantic>=2.12
+pydantic-settings
+
+# Database
+sqlalchemy>=2.0.44
+
+# Data and intelligence
+pandas>=2.3.3
+numpy>=2.3.2
+
+# Testing
+pytest
+httpx
