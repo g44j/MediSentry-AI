@@ -16,3 +16,4 @@ numpy>=2.3.2
 # Testing
 pytest
 httpx
+psycopg[binary]>=3.2
